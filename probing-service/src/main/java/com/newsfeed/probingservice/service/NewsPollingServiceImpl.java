@@ -17,7 +17,6 @@ import java.util.concurrent.atomic.AtomicBoolean;
 @Service
 class NewsPollingServiceImpl implements NewsPollingService {
 
-    //private final NewsSourceClient newsSourceClient;
     private final Map<String, NewsSourceClient> clients;
     private final Cache<Integer, Boolean> dedupCache;
     private final KafkaTemplate<String, ExternalNewsDto> kafkaTemplate;
